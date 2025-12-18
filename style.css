@@ -1,0 +1,383 @@
+
+.bg-image {
+    background-image: url(background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    color: white;
+    height: 100vh;
+}
+
+/* Overlay effect */
+.bg-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.116);
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+}
+
+/* index */
+.content h1.display-4 {
+    font-family: 'Montserrat', sans-serif; 
+    font-weight: 900; 
+    color: #ffffff; 
+    letter-spacing: 1px; 
+    margin-bottom: 0.5rem; 
+}
+
+.content p.lead {
+    font-family: 'Montserrat', sans-serif; 
+    font-weight: 400; 
+    color: #ffffff; 
+    letter-spacing: normal; 
+}
+
+.content a.btn.btn-primary {
+    font-family: 'Montserrat', sans-serif; 
+    font-weight: 400; 
+    color: #ffffff; 
+    letter-spacing: normal; 
+}
+
+/* selection */
+.hero {
+    background: linear-gradient(45deg, #1437a8 0%, #88a1cc 100%);
+    color: white;
+    overflow: hidden;
+    display: flex;
+    align-items: center; 
+    height: 100vh;  
+}
+
+/* signup */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; 
+}
+
+
+.bg-image2-wrapper {
+    background-image: url(background2.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    
+    position: relative;
+    color: white;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+
+.card-body .text-muted, .card-body .form-label {
+    color: #495057 !important; 
+    
+}
+
+/* login */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: auto; 
+}
+
+
+.bg-image3-wrapper {
+    background-image: url(background3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    
+    position: relative;
+    color: rgb(255, 255, 255);
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+
+.card-body .text-muted, .card-body .form-label {
+    color: #495057 !important; 
+    
+}
+
+/* Custom styles untuk navbar ke-2 */
+        .navbar-gradient {
+            background: linear-gradient(135deg, #93d8f8 0%, #2100b6 100%);
+
+        }
+
+            /* Logo styles */
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+.hero-section {
+    background-image: url(dits.png);
+    background-size: cover;
+    background-position: center;
+    color: linear-gradient(135deg, #93d8f8 0%, #2100b6 100%);
+    text-align: center;
+    padding: 100px 0;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+}
+
+body {
+    background: linear-gradient(rgb(133, 243, 243), rgb(89, 89, 228));
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+ /* footer*/
+ /* Footer Styles */
+.footer {
+    background: linear-gradient(135deg, #93d8f8, #2100b6); /* Same gradient color as in the recent code */
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+    margin-top: auto; /* Ensures footer stays at the bottom if using flexbox on body */
+    margin-right: 500; 
+    margin-left: 500; 
+}
+
+.footer .footer-links {
+    margin: 1rem 0;
+}
+
+.footer-links a {
+    color: #fff;
+    margin: 0 0.5rem;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer .footer-links a:hover {
+    color: #ff61e7; /* Hover color as in the recent code */
+}
+
+/* mainstudentborrow*/
+.card {
+            border-radius: 10px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .card-body {
+            padding: 2rem;
+        }
+        .card-title {
+            margin-bottom: 1.5rem;
+        }
+        .btn-primary {
+            background-color: #2575fc;
+            border-color: #2575fc;
+        }
+        .btn-primary:hover {
+            background-color: #1d5bbf;
+            border-color: #1d5bbf;
+        }
+        .form-control:invalid {
+            border-color: #ffffff;
+        }
+        .form-text {
+            color: #dc3545;
+        }
+        .form-control.is-invalid {
+            border-color: #ffffff;
+        }
+        .form-control.is-valid {
+            border-color: #198754;
+        }
+        .form-control-feedback {
+            display: none;
+        }
+        .form-control-feedback.show {
+            display: block;
+        }
+
+/*mainadminprofile*/
+.profile-sidebar {
+    background: linear-gradient(135deg, #4158D0 0%, #C850C0 100%);
+}
+
+.nav-pills .nav-link {
+    color: #6c757d;
+    border-radius: 10px;
+    padding: 12px 20px;
+    margin: 4px 0;
+    transition: all 0.3s ease;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: #f8f9fa;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #fff;
+    color: #4158D0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+    background: linear-gradient(135deg, #4158D0 0%, #C850C0 100%);
+    height: 150px;
+    border-radius: 15px;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border: 4px solid #fff;
+    margin-top: -60px;
+    background-color: #fff;
+}
+
+.settings-card {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.settings-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.form-switch .form-check-input {
+    width: 3em;
+    height: 1.5em;
+    margin-left: -3.5em;
+}
+
+.activity-item {
+    border-left: 2px solid #e9ecef;
+    padding-left: 20px;
+    position: relative;
+}
+
+/* Smooth fade + slide animation */
+.custom-modal .modal-animate {
+    transform: translateY(-20px);
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.custom-modal.show .modal-animate {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.category-arrow {
+    cursor: pointer;
+    font-size: 28px;
+    font-weight: bold;
+    color: black;
+    transition: transform 5s ease-in-out;
+}
+
+.category-arrow:hover {
+    transform: translateX(5px);
+}
+
+#inventoryList h4 {
+    width: 100%;
+}
+
+/* Arrow next to last card */
+.category-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.category-row .arrow {
+    cursor: pointer;
+    font-size: 50px;
+    font-weight: bold;
+    margin-left: 10px;
+    user-select: none;
+    color: #0d6efd;
+    transition: 0.2s;
+}
+
+/* Mobile: arrow sits beside 1 card */
+@media (max-width: 768px) {
+    .category-row {
+        flex-wrap: nowrap;   /* Force cards + arrow in one row */
+    }
+    .inventory-card {
+        width: 160px !important;  /* smaller mobile card */
+    }
+    .category-row .arrow {
+        font-size: 40px;
+        margin-left: 5px;
+    }
+}
+
+
+
+#inventoryList {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.inventory-scroll {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;            /* space between cards */
+    padding: 5px;
+}
+
+.inventory-card {
+    width: 220px;         /* adjust card width */
+}
+
+.activity-item::before {
+    content: '';
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #4158D0;
+    position: absolute;
+    left: -7px;
+    top: 5px;
+}
